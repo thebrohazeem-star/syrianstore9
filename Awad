@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجرنا للنخبة - الصفحة الرئيسية</title>
+    
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header>
+        <div class="logo">اسم متجرك</div>
+        <nav>
+            <a href="#products">المنتجات المادية</a>
+            <a href="#gaming-recharge">شحن الألعاب والرصيد</a> 
+            <a href="#about">من نحن</a>
+            <a href="#contact">اتصل بنا</a>
+        </nav>
+    </header>
+
+    <section id="products" class="container">
+        <h2>أحدث المنتجات المادية</h2>
+        <div class="product-list">
+            
+            <div class="product-card">
+                <img src="product1.jpg" alt="ساعة يد رقمية فاخرة"> 
+                <h3>ساعة يد رقمية فاخرة</h3>
+                <p class="price">150 د.م</p>
+                <a href="https://wa.me/963995292609?text=أرغب%20في%20طلب%20ساعة%20اليد%20الفاخرة.%0Aالرجاء%20تأكيد%20السعر%20150%20د.م." class="btn">اطلب الآن (واتساب)</a>
+            </div>
+
+            <div class="product-card">
+                <img src="product2.jpg" alt="سماعات رأس لاسلكية">
+                <h3>سماعات رأس لاسلكية</h3>
+                <p class="price">299 د.م</p>
+                <a href="https://wa.me/963995292609?text=أرغب%20في%20طلب%20سماعات%20الرأس%20اللاسلكية.%0Aالرجاء%20تأكيد%20السعر%20299%20د.م." class="btn">اطلب الآن (واتساب)</a>
+            </div>
+            
+        </div>
+    </section>
+
+    <section id="gaming-recharge" class="container">
+        <h2>🔥 شحن الألعاب والرصيد الفوري 🔥</h2>
+        <p class="section-description">احصل على جواهر الألعاب وبطاقات الشحن المفضلة لديك بأسرع وقت.</p>
+        
+        <div class="product-list">
+            
+            <div class="product-card gaming-card">
+                <img src="gaming-card1.jpg" alt="شحن جواهر لعبة مشهورة">
+                <h3>جواهر (اسم اللعبة) 💎</h3>
+                <p>شحن فوري بالآي دي.</p>
+                <p class="price">تبدأ من 50 د.م</p>
+                <a href="https://wa.me/963995292609?text=أرغب%20في%20شحن%20جواهر%20(اسم%20اللعبة).%0Aكم%20هي%20خيارات%20الشحن%20المتاحة؟" class="btn gaming-btn">اطلب الشحن الآن</a>
+            </div>
+
+            <div class="product-card gaming-card">
+                <img src="gaming-card2.jpg" alt="بطاقة هدايا">
+                <h3>بطاقة هدايا بلايستيشن</h3>
+                <p>رصيد لمتجر الألعاب.</p>
+                <p class="price">100 د.م</p>
+                <a href="https://wa.me/963995292609?text=أرغب%20في%20شراء%20بطاقة%20هدايا%20بلايستيشن%20بـ%20100%20د.م." class="btn gaming-btn">اطلب البطاقة</a>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>&copy; 2025 جميع الحقوق محفوظة لـ [اسم متجرك].</p>
+        <p>للتواصل: info@example.com</p>
+    </footer>
+
+</body>
+</html>
+/* تنسيقات أساسية للكل */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    direction: rtl; /* لجعل المتجر باللغة العربية */
+    text-align: right;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* تنسيق رأس الصفحة (Header) */
+header {
+    background-color: #333;
+    color: white;
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: #e67e22; /* تمييز الرابط عند المرور عليه */
+}
+
+/* تنسيق وصف القسم */
+.section-description {
+    text-align: center;
+    font-size: 18px;
+    color: #666;
+    margin-top: -15px; 
+    margin-bottom: 30px;
+}
+
+/* تنسيق قسم المنتجات وقوائمها */
+#products h2, #gaming-recharge h2 {
+    text-align: center;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.product-list {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 20px;
+}
+
+.product-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.product-card .price {
+    color: #e67e22; 
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* تنسيق زر الطلب العام */
+.btn {
+    display: inline-block;
+    background-color: #2ecc71; 
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #27ae60;
+}
+
+/* تنسيق خاص ببطاقات الشحن (Gaming Recharge) */
+.gaming-card {
+    border: 2px solid #3498db; 
+    background-color: #ecf0f1; 
+}
+
+.gaming-btn {
+    background-color: #e74c3c; 
+}
+
+.gaming-btn:hover {
+    background-color: #c0392b;
+}
+
+/* تنسيق التذييل (Footer) */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
